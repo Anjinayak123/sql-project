@@ -1,0 +1,101 @@
+auther_id,first_name,last_name,nationality,birth_date
+1,Claudette,Colcomb,China,2024-10-08
+2,Aubert,Casterou,France,2024-12-27
+3,Karlotte,Posnette,France,2024-12-18
+4,Hakeem,Pointing,Indonesia,2024-10-31
+5,Sheba,Coughlan,Indonesia,2024-11-22
+6,Geri,Vicker,Sri Lanka,2024-10-07
+7,Adelaida,McChruiter,China,2024-07-30
+8,Corrina,Pelchat,Brazil,2025-02-02
+9,Annora,Kobisch,Philippines,2025-02-28
+10,Sissie,Scrivinor,South Korea,2025-05-01
+11,Bentley,Lee,China,2024-10-10
+12,Kelcey,Petters,Greece,2025-03-18
+13,Ketty,Metson,Albania,2025-05-11
+14,Maighdiln,Rodell,Poland,2024-07-14
+15,Cosimo,Colleer,Philippines,2024-08-15
+16,Mellisa,Goodfellowe,Peru,2025-02-28
+17,Tedda,Durdy,Brazil,2025-01-28
+18,Forbes,Kingswold,Laos,2024-07-19
+19,Roobbie,Stennard,Thailand,2025-04-22
+20,Abie,Ruppeli,Cambodia,2024-06-29
+21,Kacey,Sapp,Philippines,2024-08-13
+22,Chantalle,McTrustram,Canada,2024-12-26
+23,Tamiko,Skirving,Colombia,2025-05-12
+24,Dorree,Ouver,Poland,2024-11-26
+25,Donna,Code,Uganda,2024-09-12
+26,Jayson,Bennellick,Poland,2025-06-02
+27,Natassia,Giffon,Indonesia,2024-09-04
+28,Archibald,Sidebottom,Philippines,2024-10-25
+29,Knox,Clackson,Sweden,2024-10-06
+30,Karrah,Storry,China,2025-05-11
+31,Dennison,Crust,Finland,2025-03-12
+32,Hazel,Du Hamel,France,2024-07-22
+33,Towney,Harvard,Madagascar,2024-09-18
+34,Randy,Mansford,Indonesia,2025-04-02
+35,Erhard,Rosenzwig,China,2025-02-27
+36,Hedwiga,Milne,Belarus,2025-04-04
+37,Oneida,Massie,Barbados,2025-04-27
+38,Jeromy,Macilhench,China,2025-05-18
+39,Eilis,Bonifant,Brazil,2025-04-27
+40,Berry,Gainsborough,China,2024-10-23
+41,Quinlan,Niece,Syria,2025-04-21
+42,Hinda,Tonsley,Indonesia,2025-05-07
+43,Vevay,Sutch,France,2024-07-17
+44,Ody,Foxwell,Peru,2024-12-03
+45,Gardy,Yong,Syria,2025-02-26
+46,Doralynne,Schellig,Indonesia,2024-12-27
+47,Stella,Gisborne,China,2025-01-19
+48,Conchita,Haslam,Russia,2024-08-04
+49,Christiana,Liddyard,China,2024-11-14
+50,Arron,O'Luney,Poland,2024-10-21
+51,Lizette,McIlroy,China,2024-10-03
+52,Ewan,Todd,China,2025-04-15
+53,Sandye,Gallafant,Poland,2024-11-08
+54,Harris,Harberer,Indonesia,2025-03-19
+55,Artemis,Petroff,Sweden,2025-03-08
+56,Worth,Bothram,China,2024-08-10
+57,Eolanda,Milburne,Nigeria,2025-05-21
+58,Lewes,Dagnan,Ukraine,2024-10-24
+59,Field,Joanaud,Czech Republic,2025-03-07
+60,Franklyn,Truin,Indonesia,2024-12-06
+61,Hoyt,Stein,China,2025-06-06
+62,Eddie,Simmings,Indonesia,2024-10-10
+63,Emlyn,Beushaw,France,2024-11-05
+64,Ravi,Beevens,Sweden,2025-03-19
+65,Lester,Spir,China,2025-03-05
+66,Millisent,Kiehnlt,Indonesia,2025-03-20
+67,Gus,Goard,Indonesia,2024-08-17
+68,Cirillo,Bercevelo,China,2024-09-17
+69,Stafani,Weeks,China,2024-10-18
+70,Junia,Killerby,Indonesia,2024-11-27
+71,Cointon,Mechan,Belarus,2024-12-14
+72,Carrissa,Farries,New Zealand,2025-04-14
+73,Bank,Foucar,Portugal,2025-04-14
+74,Ivette,Kinkade,Sweden,2025-06-11
+75,Keriann,Dorning,Kazakhstan,2024-07-01
+76,Phoebe,Kubat,China,2025-04-12
+77,Ciro,Hendrickson,China,2024-11-23
+78,Irita,Greenstock,Finland,2024-12-19
+79,Tamara,Bierton,Canada,2024-12-22
+80,Pearce,Miall,South Africa,2025-05-20
+81,Geneva,Byart,Kenya,2024-12-12
+82,Hesther,Desbrow,Philippines,2024-08-09
+83,Balduin,Jolly,China,2024-09-12
+84,Florie,Mulvany,Indonesia,2024-08-09
+85,Renata,Hickin,China,2024-08-12
+86,Sandra,McCole,Tanzania,2025-03-20
+87,Evered,Richter,Indonesia,2025-06-18
+88,Remus,Heggison,Serbia,2024-11-09
+89,Elwood,Peres,Sweden,2024-08-08
+90,Maighdiln,Corby,Czech Republic,2025-01-31
+91,Clerkclaude,Di Boldi,Micronesia,2025-05-21
+92,Melissa,Redwin,Norway,2024-08-05
+93,Conny,Gebuhr,China,2025-02-27
+94,Minnaminnie,Leven,Czech Republic,2025-02-19
+95,Mallory,Petrolli,China,2025-01-21
+96,Aymer,Horley,China,2024-12-18
+97,Goldarina,Merring,Finland,2025-05-18
+98,Xenos,Goodnow,Sweden,2024-11-21
+99,Marcelle,Macak,China,2024-12-31
+100,Morgun,Lett,Indonesia,2025-06-08
